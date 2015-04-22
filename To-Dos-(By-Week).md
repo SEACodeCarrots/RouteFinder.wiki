@@ -1,0 +1,4 @@
+Week of 4-21-15 (for following week):
+
+--Download Google Maps API
+--JavaScript Tutorial (http://www.w3schools.com/js/default.asp or other online tutorial resource)
